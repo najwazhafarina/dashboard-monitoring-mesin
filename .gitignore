@@ -1,0 +1,11 @@
+node_modules/
+dist/
+__pycache__/
+log_live/
+backend.db
+live_stream.db*
+*.cadangan-*
+*.zip
+!backend_db.zip
+dataset.db
+!dataset_db.zip

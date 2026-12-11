@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="/styles/Streams.xsl"?>
+<MTConnectStreams xmlns:m="urn:mtconnect.org:MTConnectStreams:1.7" xmlns="urn:mtconnect.org:MTConnectStreams:1.7" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:mtconnect.org:MTConnectStreams:1.7 /schemas/MTConnectStreams_1.7.xsd">
+  <Header creationTime="2025-11-15T02:49:59Z" sender="D0015QTD60" instanceId="1761285273" version="1.7.0.3" bufferSize="131072" nextSequence="1326863" firstSequence="1195791" lastSequence="1326862"/>
+  <Streams>
+    <DeviceStream name="Machine on my PC" uuid="Machine on my PC">
+      <ComponentStream component="Device" name="Machine on my PC" componentId="Machine on my PC">
+        <Samples>
+          <PartTemperature dataItemId="TEMPERATURE" name="current part temparature" sequence="39621" timestamp="2025-10-26T23:22:14.97581Z">0</PartTemperature>
+          <PathPosition dataItemId="WORKOFFSET_XYZ_AXIS" name="current position" sequence="1325656" timestamp="2025-11-15T06:29:26.141Z">428.807498</PathPosition>
+        </Samples>
+        <Events>
+          <PartCount dataItemId="CharacteristicsAll" name="total number of characteristics" sequence="1325069" subType="ALL" timestamp="2025-11-15T05:08:36.794Z">0</PartCount>
+          <PartCount dataItemId="CharacteristicsInTolerance" name="number of characteristics in tolerance" sequence="1325070" subType="GOOD" timestamp="2025-11-15T05:08:36.794Z">0</PartCount>
+          <PartCount dataItemId="CharacteristicsOutOfTolerance" name="number of characteristics out of tolerance" sequence="1325071" subType="BAD" timestamp="2025-11-15T05:08:36.794Z">0</PartCount>
+          <ControllerMode dataItemId="ControllerMode" name="controller mode" sequence="1325647" timestamp="2025-11-15T06:29:20.475Z">MANUAL</ControllerMode>
+          <ProcessTime dataItemId="EndMeasurementTime" name="actual measurement end time" sequence="1325645" timestamp="2025-11-15T06:29:20.474Z">2025-11-14T23:29:20.0000000Z</ProcessTime>
+          <Message dataItemId="ErrorText" name="error details" sequence="28" timestamp="2025-10-24T05:54:33.797675Z">UNAVAILABLE</Message>
+          <ProcessTime dataItemId="ExpectedEndMeasurementTime" name="expected measurement end time" sequence="1325181" timestamp="2025-11-15T05:16:03.714Z">2025-11-14T22:32:48.0000000Z</ProcessTime>
+          <FunctionalMode dataItemId="FunctionalMode" name="functional mode" sequence="1325662" timestamp="2025-11-15T06:29:53.217Z">PRODUCTION</FunctionalMode>
+          <AssetChanged dataItemId="Machine on my PC_asset_chg" sequence="19" timestamp="2025-10-24T05:54:33.7976Z">UNAVAILABLE</AssetChanged>
+          <AssetRemoved dataItemId="Machine on my PC_asset_rem" sequence="30" timestamp="2025-10-24T05:54:33.797695Z">UNAVAILABLE</AssetRemoved>
+          <Availability dataItemId="Machine on my PC_avail" sequence="12" timestamp="2025-10-24T05:54:33.797536Z">UNAVAILABLE</Availability>
+          <Program dataItemId="MachineControllerProgram" name="part program name" sequence="1325649" timestamp="2025-11-15T06:29:20.475Z"></Program>
+          <PartId dataItemId="MachinePart" name="part name" sequence="1325648" timestamp="2025-11-15T06:29:20.475Z"></PartId>
+          <PartId dataItemId="MachinePartId" name="part id" sequence="22" timestamp="2025-10-24T05:54:33.79763Z">UNAVAILABLE</PartId>
+          <PartNumber dataItemId="MachinePartNumber" name="part number" sequence="23" timestamp="2025-10-24T05:54:33.797635Z">UNAVAILABLE</PartNumber>
+          <SerialNumber dataItemId="MachinePartSerialNumber" name="part serial number" sequence="123961" timestamp="2025-10-28T10:17:03.842Z">012340</SerialNumber>
+          <Execution dataItemId="MachineState" name="status" sequence="1325661" timestamp="2025-11-15T06:29:53.217Z">READY</Execution>
+          <PartCount dataItemId="PlannedRepetition" name="number fo planned repetition" sequence="1325651" subType="ALL" timestamp="2025-11-15T06:29:20.475Z">UNAVAILABLE</PartCount>
+          <PartCount dataItemId="RemainingRepetition" name="number fo remaining repetition" sequence="1325650" subType="REMAINING" timestamp="2025-11-15T06:29:20.475Z">0</PartCount>
+          <ProcessTime dataItemId="StartMeasurementTime" name="measurement start time" sequence="1325180" timestamp="2025-11-15T05:16:03.714Z">2025-11-14T22:16:03.0000000Z</ProcessTime>
+        </Events>
+        <Condition>
+          <Normal dataItemId="StatusCond" name="status" sequence="1273275" timestamp="2025-11-14T10:44:30.446Z" type="PROGRAM"></Normal>
+          <Normal dataItemId="StatusCondMotionProgram" name="status motion program" sequence="1273274" timestamp="2025-11-14T10:44:30.446Z" type="MOTION_PROGRAM"></Normal>
+        </Condition>
+      </ComponentStream>
+    </DeviceStream>
+    <DeviceStream name="Agent" uuid="0b49a3a0-18ca-0139-8748-2cde48001122">
+      <ComponentStream component="Adapter" name="127.0.0.1:7878" componentId="_24956f03ad">
+        <Samples>
+          <AssetUpdateRate dataItemId="_24956f03ad_asset_update_rate" sequence="36" statistic="AVERAGE" timestamp="2025-10-24T05:54:33.81132Z">UNAVAILABLE</AssetUpdateRate>
+          <ObservationUpdateRate dataItemId="_24956f03ad_observation_update_rate" duration="10" sequence="1326862" statistic="AVERAGE" timestamp="2025-11-15T02:49:55.604639Z">0</ObservationUpdateRate>
+        </Samples>
+        <Events>
+          <AdapterSoftwareVersion dataItemId="_24956f03ad_adapter_software_version" sequence="37" timestamp="2025-10-24T05:54:33.811328Z">UNAVAILABLE</AdapterSoftwareVersion>
+          <AdapterURI dataItemId="_24956f03ad_adapter_uri" sequence="34" timestamp="2025-10-24T05:54:33.811294Z">shdr://127.0.0.1:7878</AdapterURI>
+          <ConnectionStatus dataItemId="_24956f03ad_connection_status" sequence="39619" timestamp="2025-10-26T23:22:14.975737Z">ESTABLISHED</ConnectionStatus>
+          <MTConnectVersion dataItemId="_24956f03ad_mtconnect_version" sequence="33" timestamp="2025-10-24T05:54:33.811287Z">UNAVAILABLE</MTConnectVersion>
+        </Events>
+      </ComponentStream>
+      <ComponentStream component="Agent" name="Agent" componentId="agent_2cde48001122">
+        <Events>
+          <AssetChanged dataItemId="agent_2cde48001122_asset_chg" sequence="6" timestamp="2025-10-24T05:54:33.785887Z">UNAVAILABLE</AssetChanged>
+          <AssetRemoved dataItemId="agent_2cde48001122_asset_rem" sequence="5" timestamp="2025-10-24T05:54:33.785871Z">UNAVAILABLE</AssetRemoved>
+          <Availability dataItemId="agent_avail" sequence="2" timestamp="2025-10-24T05:54:33.785795Z">UNAVAILABLE</Availability>
+          <DeviceAdded dataItemId="device_added" sequence="31" timestamp="2025-10-24T05:54:33.797703Z">Machine on my PC</DeviceAdded>
+          <DeviceChanged dataItemId="device_changed" sequence="3" timestamp="2025-10-24T05:54:33.785809Z">UNAVAILABLE</DeviceChanged>
+          <DeviceRemoved dataItemId="device_removed" sequence="4" timestamp="2025-10-24T05:54:33.785862Z">UNAVAILABLE</DeviceRemoved>
+        </Events>
+      </ComponentStream>
+    </DeviceStream>
+  </Streams>
+</MTConnectStreams>

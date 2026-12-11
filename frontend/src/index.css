@@ -1,0 +1,114 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  /* Palet dasbor gelap: dasar navy, kartu sedikit lebih terang, aksen biru, ungu, aqua, hijau tosca, oranye, merah. Tanpa gradasi. */
+  :root,
+  .dark {
+    --background: 224 45% 7%;
+    --foreground: 220 35% 93%;
+    --popover: 223 40% 11%;
+    --popover-foreground: 220 35% 93%;
+    --card: 223 40% 10%;
+    --card-foreground: 220 35% 93%;
+    --primary: 83 86% 63%; /* lime #b4f24e */
+    --primary-foreground: 96 76% 8%; /* tinta gelap di atas lime */
+    --secondary: 223 30% 15%;
+    --secondary-foreground: 220 35% 90%;
+    --muted: 223 30% 14%;
+    --muted-foreground: 220 14% 62%;
+    --accent: 223 35% 16%;
+    --accent-foreground: 83 70% 72%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 223 25% 17%;
+    --input: 223 25% 19%;
+    --ring: 83 86% 63%;
+    --radius: 0.75rem;
+    --chart-1: 83 86% 63%; /* lime #b4f24e */
+    --chart-2: 255 100% 64%; /* ungu #6d4aff */
+    --chart-3: 255 92% 76%; /* lilac #a78bfa */
+    --chart-4: 168 70% 45%; /* hijau tosca #22b8a0 */
+    --chart-5: 25 95% 55%; /* oranye #f97316 */
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  html {
+    color-scheme: dark;
+  }
+  body {
+    @apply bg-background text-foreground text-sm;
+  }
+}
+
+/* Jembatan warna untuk template Contribution Skyline (Alert Calendar). */
+:root,
+.dark {
+  --color-background: hsl(var(--background));
+  --color-foreground: hsl(var(--foreground));
+  --color-border: hsl(var(--border));
+  --color-muted-foreground: hsl(var(--muted-foreground));
+}
+/* Scrollbar: tipis, tanpa tombol panah, hanya terlihat samar sampai disorot. */
+@supports selector(::-webkit-scrollbar) {
+  ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+  ::-webkit-scrollbar-track,
+  ::-webkit-scrollbar-corner {
+    background: transparent;
+  }
+  ::-webkit-scrollbar-button {
+    display: none;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: rgba(231, 236, 245, 0.16);
+    border: 3px solid transparent;
+    border-radius: 999px;
+    background-clip: content-box;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: rgba(231, 236, 245, 0.34);
+    background-clip: content-box;
+  }
+}
+@supports not selector(::-webkit-scrollbar) {
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: rgba(231, 236, 245, 0.2) transparent;
+  }
+}
+/* Masuk halaman Manajemen Mesin: kotak muncul bergantian, naik halus (sama nuansanya dengan Overview). */
+@keyframes mm-in {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.mm-grid > * {
+  animation: mm-in 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+.mm-grid > *:nth-child(1) { animation-delay: 0ms; }
+.mm-grid > *:nth-child(2) { animation-delay: 60ms; }
+.mm-grid > *:nth-child(3) { animation-delay: 120ms; }
+.mm-grid > *:nth-child(4) { animation-delay: 180ms; }
+.mm-grid > *:nth-child(5) { animation-delay: 240ms; }
+.mm-grid > *:nth-child(6) { animation-delay: 300ms; }
+.mm-grid > *:nth-child(7) { animation-delay: 360ms; }
+.mm-grid > *:nth-child(8) { animation-delay: 420ms; }
+.mm-grid > *:nth-child(9) { animation-delay: 480ms; }
+@media (prefers-reduced-motion: reduce) {
+  .mm-grid > * {
+    animation: none;
+  }
+}

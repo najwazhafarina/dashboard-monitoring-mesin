@@ -1,0 +1,11 @@
+{
+  "kecepatan": 600,
+  "mulai": "sekarang",
+  "backend_url": "http://127.0.0.1:8000",
+  "mesin": {
+    "CMM1":     {"port": 5000, "url": null, "offset_adaptor_jam": 0},
+    "CONTOUR1": {"port": 5001, "url": null, "offset_adaptor_jam": 0},
+    "CMM2":     {"port": 5002, "url": null, "offset_adaptor_jam": 0, "mulai_pecahan": 0.35},
+    "CONTOUR2": {"port": 5003, "url": null, "offset_adaptor_jam": 0, "mulai_pecahan": 0.65}
+  }
+}

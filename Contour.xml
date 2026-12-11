@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<MTConnectStreams xmlns:m="urn:mtconnect.org:MTConnectStreams:1.3" xmlns="urn:mtconnect.org:MTConnectStreams:1.3" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="urn:mtconnect.org:MTConnectStreams:1.3 http://schemas.mtconnect.org/schemas/MTConnectStreams_1.3.xsd">
+  <Header creationTime="2025-12-13T07:28:15Z" sender="DESKTOP-2D4I3CA" instanceId="1765559066" version="1.4.0.10" bufferSize="131072" nextSequence="27916" firstSequence="1" lastSequence="27915"/>
+  <Streams>
+    <DeviceStream name="Formtracepak" uuid="Formtracepak">
+      <ComponentStream component="Device" name="Formtracepak" componentId="Formtracepak">
+        <Samples>
+          <PathPosition dataItemId="WORKOFFSET_XYZ_AXIS" timestamp="2025-12-13T07:28:12.3968141Z" sequence="27915">8.4294941910986 29.497535705566 140.25940868878</PathPosition>
+        </Samples>
+        <Events>
+          <PartCount dataItemId="CharacteristicsAll" timestamp="2025-12-13T07:22:17.5018883Z" sequence="27702" subType="ALL">0</PartCount>
+          <PartCount dataItemId="CharacteristicsInTolerance" timestamp="2025-12-12T17:04:26.8601272Z" sequence="26" subType="GOOD">0</PartCount>
+          <PartCount dataItemId="CharacteristicsOutOfTolerance" timestamp="2025-12-12T17:04:26.8601272Z" sequence="27" subType="BAD">0</PartCount>
+          <ControllerMode dataItemId="ControllerMode" timestamp="2025-12-13T07:22:05.2547494Z" sequence="27694">MANUAL</ControllerMode>
+          <AssetChanged dataItemId="Formtracepak_asset_chg" timestamp="2025-12-12T17:04:26.844506Z" sequence="5" assetType="">UNAVAILABLE</AssetChanged>
+          <AssetRemoved dataItemId="Formtracepak_asset_rem" timestamp="2025-12-12T17:04:26.844506Z" sequence="6" assetType="">UNAVAILABLE</AssetRemoved>
+          <Availability dataItemId="Formtracepak_avail" timestamp="2025-12-12T17:04:26.860127Z" sequence="20">AVAILABLE</Availability>
+          <FunctionalMode dataItemId="FunctionalMode" timestamp="2025-12-12T17:04:26.8601272Z" sequence="22">PRODUCTION</FunctionalMode>
+          <Program dataItemId="MachineControllerProgram" timestamp="2025-12-13T07:22:17.5018883Z" sequence="27701">UNTITLED</Program>
+          <PartId dataItemId="MachinePart" timestamp="2025-12-12T17:04:26.844506Z" sequence="10">UNAVAILABLE</PartId>
+          <PartId dataItemId="MachinePartId" timestamp="2025-12-12T17:04:26.844506Z" sequence="11">UNAVAILABLE</PartId>
+          <PartNumber dataItemId="MachinePartNumber" timestamp="2025-12-12T17:04:26.844506Z" sequence="12">UNAVAILABLE</PartNumber>
+          <SerialNumber dataItemId="MachinePartSerialNumber" timestamp="2025-12-12T17:04:26.844506Z" sequence="13">UNAVAILABLE</SerialNumber>
+          <Execution dataItemId="MachineState" timestamp="2025-12-13T07:22:05.2547494Z" name="Status" sequence="27693">READY</Execution>
+          <PartCount dataItemId="PlannedRepetition" timestamp="2025-12-12T17:04:26.844506Z" sequence="15" subType="ALL">UNAVAILABLE</PartCount>
+          <PartCount dataItemId="RemainingRepetition" timestamp="2025-12-12T17:04:26.844506Z" sequence="16" subType="REMAINING">UNAVAILABLE</PartCount>
+        </Events>
+        <Condition>
+          <Normal dataItemId="StatusCond" timestamp="2025-12-13T07:22:05.2547494Z" sequence="27696" type="PROGRAM"/>
+          <Normal dataItemId="StatusCondMotionProgram" timestamp="2025-12-13T07:22:05.2547494Z" sequence="27697" type="MOTION_PROGRAM"/>
+        </Condition>
+      </ComponentStream>
+    </DeviceStream>
+  </Streams>
+</MTConnectStreams>
